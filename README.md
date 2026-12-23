@@ -24,7 +24,7 @@ Total de vendas, percentual e comissão por vendedor, evolução mensal e rankin
 
 ![Dashboard de vendas](img/dashboard-de-vendas.png)
 
-📄 [Relatório de Vendas.pdf](Relat%C3%B3rio%20de%20Vendas.pdf)
+📄 [Relatório de Vendas.pdf](Relato%CC%81rio%20de%20Vendas.pdf)
 
 ## Tecnologias
 
